@@ -1,4 +1,5 @@
 import { loadSeasonalHighlights } from "./highlights.js";
+import { loadPackagesCatalog } from "./packages.js";
 
 const STORAGE_KEY = "wildtrail_quick_search";
 
@@ -84,6 +85,28 @@ function initDialog() {
   };
 }
 
+function initFormSummary() {
+  const container = document.querySelector("#form-submission-summary");
+  if (!container) return;
+
+  const params = new URLSearchParams(window.location.search);
+  const entries = [...params.entries()];
+
+  if (entries.length === 0) {
+    container.innerHTML = `<p>No form data was submitted. Go to <a href="contact.html">Contact &amp; Quotes</a> to fill out the form.</p>`;
+    return;
+  }
+
+  container.innerHTML = `
+    <h2>Submitted Details</h2>
+    <ul>
+      ${entries
+        .map(([key, value]) => `<li><strong>${key}:</strong> ${value || "Not provided"}</li>`)
+        .join("")}
+    </ul>
+  `;
+}
+
 function initFooterYear() {
   const yearEl = document.querySelector("#current-year");
   if (yearEl) {
@@ -94,11 +117,18 @@ function initFooterYear() {
 document.addEventListener("DOMContentLoaded", () => {
   initNavigation();
   initQuickSearch();
+  initFormSummary();
   initFooterYear();
 
   const openHighlightModal = initDialog();
   const highlightsGrid = document.querySelector("#highlights-grid");
   if (highlightsGrid) {
     loadSeasonalHighlights(highlightsGrid, openHighlightModal);
+  }
+
+  const packagesGrid = document.querySelector("#packages-grid");
+  const catalogStats = document.querySelector("#catalog-stats");
+  if (packagesGrid) {
+    loadPackagesCatalog(packagesGrid, catalogStats, openHighlightModal);
   }
 });
