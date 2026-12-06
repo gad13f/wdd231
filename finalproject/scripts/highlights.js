@@ -13,16 +13,16 @@ export async function loadSeasonalHighlights(container, onSelectHighlight) {
     container.innerHTML = items
       .map(
         (item) => `
-        <article class="highlight-card">
+        <article class="wp-highlight">
           <img src="${item.image}" alt="${item.alt}" loading="lazy" width="600" height="375">
-          <div class="card-body">
-            <span class="badge">${item.season}</span>
+          <div class="wp-highlight-body">
+            <span class="wp-season">${item.season}</span>
             <h3>${item.title}</h3>
             <p class="price-tag">${item.priceLabel}</p>
             <p>${item.summary}</p>
             <button
               type="button"
-              class="btn btn-outline view-details-btn"
+              class="wp-btn wp-btn-outline view-details-btn"
               data-id="${item.id}"
             >
               View Details
