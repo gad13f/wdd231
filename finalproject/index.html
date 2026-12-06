@@ -4,10 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Wild Path Adventures | Affordable Nature &amp; Outdoor Trips</title>
-  <meta name="description" content="Explore and discover your next outdoor adventure with guided hikes.river kayaking, camping, and eco-trails designed for solo trvelers, families, or groups.">
+  <meta name="description" content="Explore and discover your next outdoor adventure with guided hikes, river kayaking, camping, and eco-trails designed for solo travelers, families, or groups.">
   <meta name="author" content="Gad Cerda">
 
-  <meta property="og:title" content="WildPath Adventures | Affordable Nature Tourism">
+  <meta property="og:title" content="Wild Path Adventures | Affordable Nature Tourism">
   <meta property="og:description" content="Accessible outdoor adventures and nature routes tailored to personal and group budgets.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://gad13f.github.io/wdd231/finalproject/index.html">
@@ -27,7 +27,7 @@
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <header class="site-header">
-    <div class="container header-inner">
+    <div class="wp-wrap header-inner">
       <a class="brand" href="index.html">
         <span class="brand-mark" aria-hidden="true">WP</span>
         <span>Wild Path Adventures</span>
@@ -50,28 +50,28 @@
   <main id="main-content">
     <!-- Hero Section -->
     <section class="hero" aria-labelledby="hero-heading">
-      <div class="container hero-content">
+      <div class="wp-wrap hero-content">
         <p class="eyebrow">Nature Tourism To Live Unique Moments</p>
         <h1 id="hero-heading">Real Outdoor Adventures for Real Budgets</h1>
         <p class="hero-lead">
           Explore and discover your next outdoor adventure with guided hikes, river kayaking, camping, and eco-trails designed for solo travelers, families, or groups.
         </p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="packages.html">Browse All Packages</a>
-          <a class="btn btn-secondary" href="contact.html">Request a Group Quote</a>
+          <a class="wp-btn wp-btn-primary" href="packages.html">Browse All Packages</a>
+          <a class="wp-btn wp-btn-secondary" href="contact.html">Request a Group Quote</a>
         </div>
       </div>
     </section>
 
     <!-- Quick Search & Filter Engine -->
     <section class="quick-search-section" aria-labelledby="quick-search-heading">
-      <div class="container">
+      <div class="wp-wrap">
         <div class="search-card">
           <h2 id="quick-search-heading">Quick Adventure Finder</h2>
           <p>Choose your budget tier and activity style. Your selection is saved automatically for your next visit.</p>
 
           <form id="quick-search-form" class="search-form" action="packages.html" method="get">
-            <div class="form-group">
+            <div class="wp-field">
               <label for="budget-select">Budget Tier</label>
               <select id="budget-select" name="budget">
                 <option value="all">All Budgets</option>
@@ -81,7 +81,7 @@
               </select>
             </div>
 
-            <div class="form-group">
+            <div class="wp-field">
               <label for="activity-select">Activity Type</label>
               <select id="activity-select" name="activity">
                 <option value="all">All Activities</option>
@@ -91,9 +91,9 @@
               </select>
             </div>
 
-            <div class="form-actions">
-              <button type="submit" class="btn btn-primary">Find Adventures</button>
-              <button type="button" id="reset-filters-btn" class="btn btn-outline">Reset</button>
+            <div class="wp-actions">
+              <button type="submit" class="wp-btn wp-btn-primary">Find Adventures</button>
+              <button type="button" id="reset-filters-btn" class="wp-btn wp-btn-outline">Reset</button>
             </div>
           </form>
 
@@ -104,19 +104,19 @@
 
     <!-- Seasonal Highlights -->
     <section class="highlights-section" aria-labelledby="highlights-heading">
-      <div class="container">
+      <div class="wp-wrap">
         <div class="section-header">
           <h2 id="highlights-heading">Seasonal Highlights</h2>
           <p>Top value routes featured this season for accessible nature exploration.</p>
         </div>
 
-        <div id="highlights-grid" class="cards-grid" aria-live="polite"></div>
+        <div id="highlights-grid" class="wp-grid" aria-live="polite"></div>
       </div>
     </section>
 
     <!-- Why WildTrail -->
     <section class="value-section" aria-labelledby="value-heading">
-      <div class="container">
+      <div class="wp-wrap">
         <h2 id="value-heading">Built for Independent &amp; Group Explorers</h2>
         <div class="value-grid">
           <article class="value-item">
@@ -137,7 +137,7 @@
   </main>
 
   <!-- Accessible Modal Dialog for Highlight Details -->
-  <dialog id="highlight-dialog" class="detail-dialog" aria-labelledby="dialog-title">
+  <dialog id="highlight-dialog" class="wp-dialog" aria-labelledby="dialog-title">
     <div class="dialog-body">
       <div class="dialog-header">
         <h2 id="dialog-title"></h2>
@@ -148,7 +148,7 @@
   </dialog>
 
   <footer class="site-footer">
-    <div class="container footer-grid">
+    <div class="wp-wrap footer-grid">
       <div>
         <h2>Wild Path Adventures</h2>
         <p>Affordable outdoor &amp; nature travel for individuals, families, and groups.</p>
