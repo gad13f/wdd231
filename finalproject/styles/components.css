@@ -53,7 +53,6 @@ textarea {
   color: var(--color-primary);
 }
 
-/* Highlights & Grids */
 .wp-grid,
 .value-grid,
 .footer-grid,
@@ -104,7 +103,6 @@ textarea {
   margin-bottom: 1.5rem;
 }
 
-/* Modal Dialog */
 .wp-dialog {
   border: 1px solid var(--color-border);
   border-radius: 0.6rem;
@@ -139,7 +137,6 @@ textarea {
   cursor: pointer;
 }
 
-/* Footer */
 .site-footer {
   background-color: var(--color-primary);
   color: #FFFFFF;

@@ -52,10 +52,10 @@ export async function loadPackagesCatalog(gridContainer, statsContainer, onSelec
       gridContainer.innerHTML = filtered
         .map(
           (pkg) => `
-          <article class="highlight-card">
+          <article class="wp-highlight">
             <img src="${pkg.image}" alt="${pkg.alt}" loading="lazy" width="600" height="375">
-            <div class="card-body">
-              <span class="badge">${pkg.budgetLabel}</span>
+            <div class="wp-highlight-body">
+              <span class="wp-season">${pkg.budgetLabel}</span>
               <h3>${pkg.title}</h3>
               <p class="price-tag">${pkg.priceLabel}</p>
               <p><strong>Location:</strong> ${pkg.location}</p>
@@ -63,7 +63,7 @@ export async function loadPackagesCatalog(gridContainer, statsContainer, onSelec
               <p>${pkg.summary}</p>
               <button
                 type="button"
-                class="btn btn-outline view-package-btn"
+                class="wp-btn wp-btn-outline view-package-btn"
                 data-id="${pkg.id}"
               >
                 View Details

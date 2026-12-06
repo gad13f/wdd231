@@ -10,6 +10,8 @@
   <meta property="og:title" content="Packages &amp; Destinations | Wild Path Adventures">
   <meta property="og:description" content="Compare budget-friendly outdoor trips for solo backpackers, families, and groups.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gad13f.github.io/wdd231/finalproject/packages.html">
+  <meta property="og:image" content="https://gad13f.github.io/wdd231/finalproject/images/canyon.jpg">
 
   <link rel="icon" href="images/favicon.svg">
 
@@ -25,17 +27,17 @@
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <header class="site-header">
-    <div class="container header-inner">
+    <div class="wp-wrap header-inner">
       <a class="brand" href="index.html">
         <span class="brand-mark" aria-hidden="true">WP</span>
         <span>Wild Path Adventures</span>
       </a>
 
-      <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+      <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="wp-menu" aria-label="Toggle navigation menu">
         ☰
       </button>
 
-      <nav id="primary-nav" class="primary-nav" aria-label="Main Navigation">
+      <nav id="wp-menu" class="wp-menu" aria-label="Main Navigation">
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="packages.html" aria-current="page">Packages &amp; Destinations</a></li>
@@ -47,14 +49,14 @@
 
   <main id="main-content" class="page-main">
     <section class="page-banner">
-      <div class="container">
+      <div class="wp-wrap">
         <h1>Packages &amp; Destinations</h1>
         <p>Filter affordable outdoor trips by budget tier or activity and inspect full trip details.</p>
       </div>
     </section>
 
     <section class="catalog-section" aria-labelledby="catalog-heading">
-      <div class="container">
+      <div class="wp-wrap">
         <div class="filter-bar">
           <div>
             <h2 id="catalog-heading">Adventure Catalog</h2>
@@ -62,7 +64,7 @@
           </div>
 
           <div class="filter-controls">
-            <div class="form-group">
+            <div class="wp-field">
               <label for="catalog-budget">Budget Tier</label>
               <select id="catalog-budget">
                 <option value="all">All Budgets</option>
@@ -72,7 +74,7 @@
               </select>
             </div>
 
-            <div class="form-group">
+            <div class="wp-field">
               <label for="catalog-activity">Activity Type</label>
               <select id="catalog-activity">
                 <option value="all">All Activities</option>
@@ -82,27 +84,27 @@
               </select>
             </div>
 
-            <button type="button" id="clear-catalog-filters" class="btn btn-outline">Show All</button>
+            <button type="button" id="clear-catalog-filters" class="wp-btn wp-btn-outline">Show All</button>
           </div>
         </div>
 
-        <div id="packages-grid" class="cards-grid" aria-live="polite"></div>
+        <div id="packages-grid" class="wp-grid" aria-live="polite"></div>
       </div>
     </section>
   </main>
 
-  <dialog id="highlight-dialog" class="detail-dialog" aria-labelledby="dialog-title">
-    <div class="dialog-body">
-      <div class="dialog-header">
+  <dialog id="highlight-dialog" class="wp-dialog" aria-labelledby="dialog-title">
+    <div class="wp-dialog-inner">
+      <div class="wp-dialog-top">
         <h2 id="dialog-title"></h2>
-        <button id="close-dialog-btn" class="close-btn" type="button" aria-label="Close modal">✕</button>
+        <button id="close-dialog-btn" class="wp-close" type="button" aria-label="Close modal">✕</button>
       </div>
       <div id="dialog-content"></div>
     </div>
   </dialog>
 
   <footer class="site-footer">
-    <div class="container footer-grid">
+    <div class="wp-wrap footer-grid">
       <div>
         <h2>Wild Path Adventures</h2>
         <p>Affordable outdoor &amp; nature travel for individuals, families, and groups.</p>

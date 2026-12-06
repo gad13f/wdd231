@@ -27,7 +27,7 @@
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <header class="site-header">
-    <div class="container header-inner">
+    <div class="wp-wrap header-inner">
       <a class="brand" href="index.html">
         <span class="brand-mark" aria-hidden="true">WP</span>
         <span>Wild Path Adventures</span>
@@ -49,33 +49,33 @@
 
   <main id="main-content" class="page-main">
     <section class="page-banner">
-      <div class="container">
+      <div class="wp-wrap">
         <h1>Contact &amp; Trip Quotes</h1>
         <p>Tell us about your group size, preferred activity, and budget to receive a transparent quote.</p>
       </div>
     </section>
 
     <section class="contact-section" aria-labelledby="quote-form-heading">
-      <div class="container contact-grid">
+      <div class="wp-wrap contact-grid">
         <form action="form-action.html" method="get" class="quote-form" aria-labelledby="quote-form-heading">
           <h2 id="quote-form-heading">Request a Trip Quote</h2>
 
-          <div class="form-group">
+          <div class="wp-field">
             <label for="full-name">Full Name</label>
             <input id="full-name" name="name" type="text" required placeholder="Alex Rivera">
           </div>
 
-          <div class="form-group">
+          <div class="wp-field">
             <label for="email">Email Address</label>
             <input id="email" name="email" type="email" required placeholder="alex@example.com">
           </div>
 
-          <div class="form-group">
+          <div class="wp-field">
             <label for="group-size">Number of Travelers</label>
             <input id="group-size" name="travelers" type="number" min="1" max="50" value="2" required>
           </div>
 
-          <div class="form-group">
+          <div class="wp-field">
             <label for="trip-type">Preferred Activity</label>
             <select id="trip-type" name="activity" required>
               <option value="Hiking">Hiking &amp; Trekking</option>
@@ -84,17 +84,17 @@
             </select>
           </div>
 
-          <div class="form-group">
+          <div class="wp-field">
             <label for="budget-range">Target Budget per Person ($ USD)</label>
             <input id="budget-range" name="budget" type="number" min="20" max="2000" value="120" required>
           </div>
 
-          <div class="form-group">
+          <div class="wp-field">
             <label for="notes">Trip Notes or Dates</label>
             <textarea id="notes" name="notes" rows="4" placeholder="Share preferred dates, experience level, or questions..."></textarea>
           </div>
 
-          <button type="submit" class="btn btn-primary">Submit Quote Request</button>
+          <button type="submit" class="wp-btn wp-btn-primary">Submit Quote Request</button>
         </form>
 
         <aside class="contact-info">
@@ -109,7 +109,7 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-grid">
+    <div class="wp-wrap footer-grid">
       <div>
         <h2>Wild Path Adventures</h2>
         <p>Affordable outdoor &amp; nature travel for individuals, families, and groups.</p>

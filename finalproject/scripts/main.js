@@ -79,7 +79,7 @@ function initDialog() {
       <p><strong>Budget Tier:</strong> ${item.budgetTier}</p>
       <p><strong>Price:</strong> ${item.priceLabel}</p>
       <p>${item.details}</p>
-      <p><a class="btn btn-primary" href="packages.html">See Full Package Catalog</a></p>
+      <p><a class="wp-btn wp-btn-primary" href="packages.html">See Full Package Catalog</a></p>
     `;
     dialog.showModal();
   };

@@ -67,7 +67,7 @@ a {
   padding: 0.5rem 1rem;
 }
 
-.container {
+.wp-wrap {
   width: min(100% - 2rem, 1140px);
   margin-inline: auto;
 }
@@ -85,6 +85,7 @@ a {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
   min-height: 4rem;
   gap: 1rem;
 }
@@ -112,24 +113,31 @@ a {
 }
 
 .menu-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   background: transparent;
   color: #FFFFFF;
   border: 1px solid rgba(255, 255, 255, 0.4);
   border-radius: 0.35rem;
   padding: 0.35rem 0.65rem;
   font-size: 1.25rem;
+  line-height: 1;
   cursor: pointer;
 }
 
+.wp-menu,
 .primary-nav {
   display: none;
   width: 100%;
 }
 
+.wp-menu.is-open,
 .primary-nav.is-open {
   display: block;
 }
 
+.wp-menu ul,
 .primary-nav ul {
   list-style: none;
   margin: 0.5rem 0 0;
@@ -139,6 +147,12 @@ a {
   gap: 0.5rem;
 }
 
+.wp-menu li,
+.primary-nav li {
+  list-style: none;
+}
+
+.wp-menu a,
 .primary-nav a {
   display: block;
   color: #FFFFFF;
@@ -148,6 +162,8 @@ a {
   font-weight: 600;
 }
 
+.wp-menu a[aria-current="page"],
+.wp-menu a:hover,
 .primary-nav a[aria-current="page"],
 .primary-nav a:hover {
   background-color: var(--color-accent);
@@ -179,7 +195,7 @@ a {
   margin-top: 1.25rem;
 }
 
-.btn {
+.wp-btn {
   display: inline-block;
   font-family: var(--font-heading);
   font-weight: 600;
@@ -191,21 +207,21 @@ a {
   font-size: 0.95rem;
 }
 
-.btn-primary {
+.wp-btn-primary {
   background-color: var(--color-accent);
   color: #FFFFFF;
 }
 
-.btn-primary:hover {
+.wp-btn-primary:hover {
   background-color: var(--color-accent-dark);
 }
 
-.btn-secondary {
+.wp-btn-secondary {
   background-color: #FFFFFF;
   color: var(--color-primary);
 }
 
-.btn-outline {
+.wp-btn-outline {
   background-color: transparent;
   color: var(--color-primary);
   border-color: var(--color-primary);
@@ -230,13 +246,19 @@ a {
     display: none;
   }
 
-  .primary-nav {
-    display: block;
+  .wp-menu,
+  .primary-nav,
+  .wp-menu.is-open,
+  .primary-nav.is-open {
+    display: flex;
+    align-items: center;
     width: auto;
   }
 
+  .wp-menu ul,
   .primary-nav ul {
     flex-direction: row;
+    align-items: center;
     margin-top: 0;
   }
 }
